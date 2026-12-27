@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CRUD Operation Application">
+    <title>CRUD Operation</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>CRUD Operation</h2>
+
+        <button id="addBtn" class="add-btn">Add +</button>
+
+        <!-- Add / Edit Form -->
+        <form id="userForm" class="user-form" hidden>
+
+            <h3 id="formTitle">Add User</h3>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email"
+                required
+            >
+
+            <div class="form-buttons">
+                <button type="submit" id="saveBtn">Save</button>
+                <button type="button" id="cancelBtn">Cancel</button>
+            </div>
+
+        </form>
+
+        <!-- User Table -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="userTable">
+                <!-- Dynamic records appear here -->
+            </tbody>
+        </table>
+
+        <p id="emptyMessage">No records found.</p>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
